@@ -95,9 +95,6 @@ include 'config.php';
               }
           }
           
-
-
-
           echo '<tr>';
           echo '<td colspan="3" align="right">Total</td>';
           echo '<td>'.$total.'</td>';
